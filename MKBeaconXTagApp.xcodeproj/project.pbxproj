@@ -1,0 +1,1321 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 54;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		02508DE673BC430733FF8CB3 /* bxt_switchSelectedIcon@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 9C18D981E32EF6E9F114AD79 /* bxt_switchSelectedIcon@2x.png */; };
+		089AF468B38D3A6537D7546D /* MKBXTSlotBeaconCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 33F4CC139DBCB643DAE56FCC /* MKBXTSlotBeaconCell.swift */; };
+		08DB00D1AB7042D1E0BE1F0F /* MKBXTAccelerationController.swift in Sources */ = {isa = PBXBuildFile; fileRef = D76036D4BEE9FAE1B37E1359 /* MKBXTAccelerationController.swift */; };
+		0D9683ADBC77AF2782FCBC3F /* bxt_slot_baseParams@3x.png in Resources */ = {isa = PBXBuildFile; fileRef = D736845221991949327BE744 /* bxt_slot_baseParams@3x.png */; };
+		0E2ECE78AD293ACF1EBD4757 /* bxt_signalIcon@3x.png in Resources */ = {isa = PBXBuildFile; fileRef = 2CBBF39C9E9EBBC8A10C01E1 /* bxt_signalIcon@3x.png */; };
+		0FC54FC134269907441D078A /* MKSwiftCustomUI in Frameworks */ = {isa = PBXBuildFile; productRef = FC55D1512C7F6D251F6242FA /* MKSwiftCustomUI */; };
+		14F08EE92CC2F7A99A4BDB27 /* MKBXTSlotTriggerViewAdopter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E4ADDB525B210DFD0CCCF9F /* MKBXTSlotTriggerViewAdopter.swift */; };
+		16E2CFE63A610D8547020BCA /* MKBXTSlotConfigDefines.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA8F66E3338E19A636159047 /* MKBXTSlotConfigDefines.swift */; };
+		197FF815236E5D6D4964AB42 /* CBPeripheral+MKBXTAdd.swift in Sources */ = {isa = PBXBuildFile; fileRef = D97FD61D89DC8D9A9CE9ADD0 /* CBPeripheral+MKBXTAdd.swift */; };
+		1CD6545FC8A4D61F5439B0C5 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 8BD0D05375D5F9200E610D19 /* Assets.xcassets */; };
+		1E49032A20677056FCDE2CB1 /* bxt_slotFrameType@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 9D12F0197AE7561FCDC7C47D /* bxt_slotFrameType@2x.png */; };
+		1FCC13CC41435AF0E8885F37 /* bxt_signalIcon@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 3669E9701B8031BF973ECC2B /* bxt_signalIcon@2x.png */; };
+		1FD2AE404A04FEC97E317364 /* bxt_slotAdvContent@3x.png in Resources */ = {isa = PBXBuildFile; fileRef = AFA19C7A3DCF1570C3CE05F6 /* bxt_slotAdvContent@3x.png */; };
+		20FD19E3B3E96877EBE2F0E0 /* MKBXTScanTagInfoCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83E146998F8971CE84FDD946 /* MKBXTScanTagInfoCell.swift */; };
+		2141C6ABE8A74C7192A8A0F8 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABB2FA85370344E2C98146AD /* SceneDelegate.swift */; };
+		2432E95A947FA55096728E5F /* bxt_wifiSignalIcon@3x.png in Resources */ = {isa = PBXBuildFile; fileRef = 759BC7253C08CC20A65C0EC8 /* bxt_wifiSignalIcon@3x.png */; };
+		272A2EDC415A56E3633AC13B /* bxt_slotConfigUnselectedIcon@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 5709CBFDDEC2BD6F6842FF6F /* bxt_slotConfigUnselectedIcon@2x.png */; };
+		2B7504B86D90CDB1DC37230E /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 5B4FCADA2955B97726F4E4A0 /* Foundation.framework */; };
+		2B8FDDFF503B06D6C52CF023 /* MKBXTSlotConfigDataModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6602A6495EF9F0461A90C76D /* MKBXTSlotConfigDataModel.swift */; };
+		2F1A43810C4407637EB42C4F /* MKBXTQuickSwitchController.swift in Sources */ = {isa = PBXBuildFile; fileRef = DAE34D65778AC395E2B9BC0B /* MKBXTQuickSwitchController.swift */; };
+		2F5AF243EE9E9C28082BAC41 /* MKBXTSlotController.swift in Sources */ = {isa = PBXBuildFile; fileRef = B014D3DE525BF2DF12DD5912 /* MKBXTSlotController.swift */; };
+		2FEBE17B8F134A977ACF84EE /* MKBXTOperation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 404CB3D63C9042EAC0B08BB8 /* MKBXTOperation.swift */; };
+		309104BED789B0456AA8B5C8 /* MKBXTRemoteReminderController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6B500788A522A86AF91C57E3 /* MKBXTRemoteReminderController.swift */; };
+		30C5584F40F5261DE8A0469E /* MKBXTScanInfoCellModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77116925C86EB77A48AB340D /* MKBXTScanInfoCellModel.swift */; };
+		3316D4155EC9B19DCBCAE51D /* bxt_wifiGraySignalIcon@3x.png in Resources */ = {isa = PBXBuildFile; fileRef = 617AAE3835445CF715FEDB25 /* bxt_wifiGraySignalIcon@3x.png */; };
+		337BE5864DC3E48A635AE114 /* MKBXTSensorConfigController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F04C3CD42BE42D8078F3AA3 /* MKBXTSensorConfigController.swift */; };
+		34E61850AED690102EAEB177 /* bxt_littleBluePoint@3x.png in Resources */ = {isa = PBXBuildFile; fileRef = 6BEAFA8E98E9E23F24F8015D /* bxt_littleBluePoint@3x.png */; };
+		34FFCA6742B66F7A33650786 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 41A08C34DEEB6BEA8C78AB1F /* LaunchScreen.storyboard */; };
+		35273E4DFBEA4D9DAD5903FF /* bxt_deviceTabBarItemUnselected@3x.png in Resources */ = {isa = PBXBuildFile; fileRef = AFA7AC1259259176016DC7DB /* bxt_deviceTabBarItemUnselected@3x.png */; };
+		36797EC8D706F126D4F59846 /* MKBXTPeripheral.swift in Sources */ = {isa = PBXBuildFile; fileRef = AAA7C8833EA9E82D38043784 /* MKBXTPeripheral.swift */; };
+		38141326B201699EA8D64F8D /* MKBXTScanDeviceInfoCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A7D04F6AA1FD4E48AADED49 /* MKBXTScanDeviceInfoCell.swift */; };
+		3C21EBF961EB689F7C9EC9D7 /* bxt_deviceTabBarItemSelected@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = C649ED38139CB2766A0B96DC /* bxt_deviceTabBarItemSelected@2x.png */; };
+		3C76D5A1B12B1D42D93F7D44 /* bxt_slotFrameType@3x.png in Resources */ = {isa = PBXBuildFile; fileRef = 4A1A285D1E35FDEE11680352 /* bxt_slotFrameType@3x.png */; };
+		3C8ACDF93BC81B155BA02223 /* bxt_switchUnselectedIcon@3x.png in Resources */ = {isa = PBXBuildFile; fileRef = 831CCEC8989DD9818AB35E46 /* bxt_switchUnselectedIcon@3x.png */; };
+		3D68DB695DFABFB131A118B5 /* SnapKit in Frameworks */ = {isa = PBXBuildFile; productRef = 44CE4AC8C88E50BB49FA776E /* SnapKit */; };
+		3DC3AEAFDD8981DE508389B6 /* MKBXTScanPageAdopter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 81306442CBCB41B821AC8C64 /* MKBXTScanPageAdopter.swift */; };
+		41B0837751AA26FA283D1E3C /* bxt_threeAxisAcceLoadingIcon@3x.png in Resources */ = {isa = PBXBuildFile; fileRef = ACA25150417E54145B3D798F /* bxt_threeAxisAcceLoadingIcon@3x.png */; };
+		425390442AB809BEB11932AC /* bxt_threeAxisAcceLoadingIcon@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 4FB4C9857C635CCAB5008431 /* bxt_threeAxisAcceLoadingIcon@2x.png */; };
+		4371A94CDD6BC3027AD4C21A /* MKBXTSDKDataAdopter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E49FDFCE0AEDFC1AED860DE /* MKBXTSDKDataAdopter.swift */; };
+		4532CE2D786C1AA1616AC367 /* bxt_scanRightAboutIcon@3x.png in Resources */ = {isa = PBXBuildFile; fileRef = E5539E91028C902192D1F468 /* bxt_scanRightAboutIcon@3x.png */; };
+		472A72EB926293CF78150CD4 /* MKBXTAccelerationParamsCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = EAA27FE88CE99709C3955BBB /* MKBXTAccelerationParamsCell.swift */; };
+		4953BDD931B639D180FFB91E /* bxt_slotTabBarItemSelected@3x.png in Resources */ = {isa = PBXBuildFile; fileRef = CB9C9A4D65D02D192436016E /* bxt_slotTabBarItemSelected@3x.png */; };
+		4A19F73B54326FFD38EA2876 /* MKBXTBaseBeacon.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2FB7EC9AB1336634485595E6 /* MKBXTBaseBeacon.swift */; };
+		4ABB4FB63435F07600BBC1FD /* bxt_wifiGraySignalIcon@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 4E25CB194B86ED8787AFB136 /* bxt_wifiGraySignalIcon@2x.png */; };
+		4B0986376DF45682598CC523 /* bxt_slotTabBarItemUnselected@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 9A5ACDB0CF9BB7DC2891FC91 /* bxt_slotTabBarItemUnselected@2x.png */; };
+		4B23828457A5D84E1C6820FA /* IQKeyboardManagerSwift in Frameworks */ = {isa = PBXBuildFile; productRef = 21C14A61C6D342DB48F4E2DF /* IQKeyboardManagerSwift */; };
+		4FB65BAAB9C9DEF3210AAA4D /* MKBaseSwiftModule in Frameworks */ = {isa = PBXBuildFile; productRef = B4E67C047EFE0BCD4FCD6384 /* MKBaseSwiftModule */; };
+		502AD50CBFA77FD4742403F0 /* MKBXTQuickSwitchModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8BBCBFE571FB9FE4C94239D2 /* MKBXTQuickSwitchModel.swift */; };
+		5216F12B96008C02FC443629 /* bxt_scanRightAboutIcon@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = E62D2F71DAE59D5DCCA89DE8 /* bxt_scanRightAboutIcon@2x.png */; };
+		5240D4E4DD05C21E24DB14A9 /* MKBXTSettingModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 389B1C9FDB3E333A94D660B0 /* MKBXTSettingModel.swift */; };
+		5453740CD9A6F8C0DE420F04 /* MKBXTInterface.swift in Sources */ = {isa = PBXBuildFile; fileRef = 657CE63D36E6F87359ED502D /* MKBXTInterface.swift */; };
+		56E762C1F4FE0924232D4DEC /* MKBXTConnectManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FC3CF85E4331A24DD196DC9 /* MKBXTConnectManager.swift */; };
+		5B4FA994A92383E7156514A4 /* MKBXTSlotTagInfoCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3FCBE5F17D09EF24BB24FB38 /* MKBXTSlotTagInfoCell.swift */; };
+		629421882785F6D671A12955 /* bxt_scan_refreshIcon@3x.png in Resources */ = {isa = PBXBuildFile; fileRef = 045C63BD5EC54A29418D8308 /* bxt_scan_refreshIcon@3x.png */; };
+		632EC3CAB437E579F9969AA7 /* MKBXTSlotConfigController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 587146F482C2192DBE1586AE /* MKBXTSlotConfigController.swift */; };
+		6347F827FA82A499AE8E7FB5 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = DF5A1FD3994DCCD465CDA79D /* AppDelegate.swift */; };
+		6495269C3D0884020E19C853 /* MKBXTSlotParamCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C4FC43013585F709A55F52F /* MKBXTSlotParamCell.swift */; };
+		68FE900E17ADE74E2FB7CC9A /* MKBXTHallSensorController.swift in Sources */ = {isa = PBXBuildFile; fileRef = BAA15FB8936FEEAE844FD516 /* MKBXTHallSensorController.swift */; };
+		6976408B2B62EB8C58E50748 /* MKBXTHallSensorModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7DF4E3FD923172F02A4368CB /* MKBXTHallSensorModel.swift */; };
+		6C948D6AE2D3191F70B93909 /* MKBXTTabBarController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 663C6A8322BCE0A88F2DAA1D /* MKBXTTabBarController.swift */; };
+		6DA11CD6D2887388C1F448DC /* MKBXTResources.swift in Sources */ = {isa = PBXBuildFile; fileRef = 532FCE7974B955AC3B9F8F32 /* MKBXTResources.swift */; };
+		6F3D9D60F5AF80EA49D3804A /* MKBXTSDKDefines.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3EDFC0D5AE7296C75DEC53C /* MKBXTSDKDefines.swift */; };
+		72DD6C96AB24EA8E56F5081C /* MKBXTSlotURLCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = C34DD89792E99E93FA5982D4 /* MKBXTSlotURLCell.swift */; };
+		72F1C9887E8A2BB42C1F91B6 /* MKBXTRemoteReminderModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3C36CA5ED9D1FCA2B4270464 /* MKBXTRemoteReminderModel.swift */; };
+		7332D327324E3ADADD42F42A /* MKBXTAccelerationModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F70693433F5271F283A07248 /* MKBXTAccelerationModel.swift */; };
+		7B333D14A07010149530897B /* MKBXTSlotUIDCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8683B83D37CAC2616BD1B0F2 /* MKBXTSlotUIDCell.swift */; };
+		7BAD2CBB47852586219B1374 /* MKBXTScanFilterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5AE94E327609E0AA1381318 /* MKBXTScanFilterView.swift */; };
+		7C7EC1F8D86D24A664D0C113 /* MKBXTSlotModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = DC5D528B25C14906780E1604 /* MKBXTSlotModel.swift */; };
+		7D1F6F5F29D7A7D7F4AD2A0A /* MKBXTTaskAdopter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6894E4C83A6B821CE1877085 /* MKBXTTaskAdopter.swift */; };
+		83906185BFE5C7E0FDCA4B7E /* bxt_settingTabBarItemUnselected@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 3CAAB61D554193F95CE83A02 /* bxt_settingTabBarItemUnselected@2x.png */; };
+		843A9F79FF7269373C6BEE93 /* MKBXTInputDodger.swift in Sources */ = {isa = PBXBuildFile; fileRef = 36393840195D4362E3DE8140 /* MKBXTInputDodger.swift */; };
+		8496C155892F527C3AF65F49 /* MKBXTDeviceInfoController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 572203FB6009078F9CAED1C1 /* MKBXTDeviceInfoController.swift */; };
+		89D5887A5C968F77A28E3E2E /* MKBXTAccelerationHeaderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF41C74AFC278C6B32B09C49 /* MKBXTAccelerationHeaderView.swift */; };
+		8B4F953924A1ECE76424A3C2 /* MKBXTStaticHeartbeatController.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCA6BF991137EF36439AFF34 /* MKBXTStaticHeartbeatController.swift */; };
+		8FA5A95C619B67AC4541CEDE /* bxt_slotConfigSelectedIcon@3x.png in Resources */ = {isa = PBXBuildFile; fileRef = E3E9A0D26075EE4033D0668B /* bxt_slotConfigSelectedIcon@3x.png */; };
+		92C854AEAC94138CCBC36B83 /* MKBXTSettingController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 116A81152765A3FD3D6B012B /* MKBXTSettingController.swift */; };
+		9A6E537607979AFF3E9FF056 /* bxt_switchSelectedIcon@3x.png in Resources */ = {isa = PBXBuildFile; fileRef = D79588ADBBB3C5D6735AE364 /* bxt_switchSelectedIcon@3x.png */; };
+		9AC71D107993C65AC29D155F /* MKBXTRemoteReminderCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 91DC5B343F6E53DB11D177C0 /* MKBXTRemoteReminderCell.swift */; };
+		A2ED5C9020754F92591AA57D /* bxt_slotTabBarItemUnselected@3x.png in Resources */ = {isa = PBXBuildFile; fileRef = F14240276619CCACBF69C46C /* bxt_slotTabBarItemUnselected@3x.png */; };
+		A2F3B324F0797450C4FDCDED /* MKBXTDeviceInfoModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E58F59A281CB4EED4CF6837 /* MKBXTDeviceInfoModel.swift */; };
+		AA89B935A50FCE9AD236A71D /* MKBXTCentralManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1CE9391785021CC868E76A9 /* MKBXTCentralManager.swift */; };
+		AA90A5851ABE869AC95F900B /* MKBXTTaskOperationID.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14F3B51AD8A83A06CD41D725 /* MKBXTTaskOperationID.swift */; };
+		B1921F71031DA91B80C0B400 /* bxt_slotParamsTriggerIcon@3x.png in Resources */ = {isa = PBXBuildFile; fileRef = 62050F5248D03412A336C1A2 /* bxt_slotParamsTriggerIcon@3x.png */; };
+		B27DD56391001C00A3A687DF /* bxt_aboutBottomIcon@3x.png in Resources */ = {isa = PBXBuildFile; fileRef = B5AE03A58F36D5BA4D47AC24 /* bxt_aboutBottomIcon@3x.png */; };
+		B648C5376E1BF89496DDA56F /* bxt_batteryHighest@3x.png in Resources */ = {isa = PBXBuildFile; fileRef = EDAB9BD50500EE1F576E785F /* bxt_batteryHighest@3x.png */; };
+		B832CC9BF062A27B8F9096F5 /* bxt_settingTabBarItemSelected@3x.png in Resources */ = {isa = PBXBuildFile; fileRef = 8C589C90FAC3914E4A72ED6C /* bxt_settingTabBarItemSelected@3x.png */; };
+		BB3A7CCABE80FA3C8AFE4A8F /* bxt_about_logo@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 214C2F2CCE65F11277B001F9 /* bxt_about_logo@2x.png */; };
+		BCB69ADE39C1F0184A1452C3 /* bxt_slotAdvContent@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 1D0AB4B6E5CC95BE709783DA /* bxt_slotAdvContent@2x.png */; };
+		BF50BFD7C9C1DD907CF0BE3F /* bxt_slotTabBarItemSelected@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = F9108A8F2E0954D9A54EF884 /* bxt_slotTabBarItemSelected@2x.png */; };
+		C06DC0745B29B657A82DF9FB /* bxt_switchUnselectedIcon@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = F48782C2F6D763E9DA8925FA /* bxt_switchUnselectedIcon@2x.png */; };
+		C192C8C2294C776B4CFA4B23 /* bxt_aboutBottomIcon@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 0A627E5E6662651E23BEA937 /* bxt_aboutBottomIcon@2x.png */; };
+		C265AED9AED99B68C1EF33C8 /* bxt_deviceTabBarItemUnselected@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 9CF20DA6479828E05BFC93F9 /* bxt_deviceTabBarItemUnselected@2x.png */; };
+		C68671A42CFF53FBBCA894DD /* MKBXTSlotTriggerCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 52D3E921E290F1340A547705 /* MKBXTSlotTriggerCell.swift */; };
+		C89712011DE1BE224A2BB3E4 /* bxt_slotSaveIcon@3x.png in Resources */ = {isa = PBXBuildFile; fileRef = 37F2BC0CA587CF07BDA6ACE6 /* bxt_slotSaveIcon@3x.png */; };
+		C977861C5786D58831FA60F0 /* MKSwiftBeaconXCustomUI in Frameworks */ = {isa = PBXBuildFile; productRef = 98F6C23A116E259D46F62C93 /* MKSwiftBeaconXCustomUI */; };
+		CA9ACFD46AFD918C410A03A8 /* bxt_batteryHighest@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 94986AFCEE081C4DD78A6B80 /* bxt_batteryHighest@2x.png */; };
+		CB78D08B2436717C78B3E4B0 /* MKBXTAboutController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9BD6CE663B4482274702EFCF /* MKBXTAboutController.swift */; };
+		CBFF47DBCABD406117FF0423 /* bxt_slot_baseParams@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = D6FB899AA6B3C959DB312AC4 /* bxt_slot_baseParams@2x.png */; };
+		CD652F0B65633D3C715A1C96 /* bxt_scan_refreshIcon@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 710EF446E81AC43B84E99026 /* bxt_scan_refreshIcon@2x.png */; };
+		D187CC4893BD691D10A7848B /* bxt_wifiSignalIcon@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 9A55B01980E09EA7C460FD28 /* bxt_wifiSignalIcon@2x.png */; };
+		D27F545DE3C0257E0C97E645 /* MKBXTHallSensorStatusCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB20F7E885BC43D60F4D3A82 /* MKBXTHallSensorStatusCell.swift */; };
+		D28AA62360DF5D9B38C94BE8 /* bxt_deviceTabBarItemSelected@3x.png in Resources */ = {isa = PBXBuildFile; fileRef = 27801155E70C4FDA6B60C32D /* bxt_deviceTabBarItemSelected@3x.png */; };
+		D3D3A1039EB608487720741B /* MKBXTInterface+MKBXTConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3AF1C58D89D2C9A5E49D42A /* MKBXTInterface+MKBXTConfig.swift */; };
+		D3D41D50C111A8414B3FC1B2 /* MKBXTHallSensorHeaderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7469BA85BEA38594E2DDAB03 /* MKBXTHallSensorHeaderView.swift */; };
+		D4B1B1B005C14DB4CAB074B7 /* bxt_settingTabBarItemUnselected@3x.png in Resources */ = {isa = PBXBuildFile; fileRef = B07D941F147E588E5D39B93A /* bxt_settingTabBarItemUnselected@3x.png */; };
+		DAD52C8776FC38A09C671B5A /* MKBXTUpdateController.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCD5AE8B3B9E6F5D8A0CADA8 /* MKBXTUpdateController.swift */; };
+		DE4C745CF1AC706202248ED3 /* bxt_slotConfigUnselectedIcon@3x.png in Resources */ = {isa = PBXBuildFile; fileRef = E7D14138BDBBE03382D85F10 /* bxt_slotConfigUnselectedIcon@3x.png */; };
+		E16A1D19962C712FB42DA00A /* MKBXTSlotFrameTypePickView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 11053F2A459C66203CD142AD /* MKBXTSlotFrameTypePickView.swift */; };
+		E4E8ED99D2410B378DD1DB76 /* MKSwiftBleModule in Frameworks */ = {isa = PBXBuildFile; productRef = 0A50ABE0A14C14FAA537D822 /* MKSwiftBleModule */; };
+		E957E7D4E06A9701FBFE2407 /* MKBXTScanController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 232B766B99E228AF245C2179 /* MKBXTScanController.swift */; };
+		EAA2339A878E692942E402DB /* bxt_slotSaveIcon@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 5384BEDA3229EABA15ED8BCA /* bxt_slotSaveIcon@2x.png */; };
+		EB0793690C9A96E91B6ACDB8 /* bxt_slotParamsTriggerIcon@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = D06D12A812B7DE6E11D5520F /* bxt_slotParamsTriggerIcon@2x.png */; };
+		ED67BA6E70149CCE74FE4CA5 /* MKBXTStaticHeartbeatModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4D8A9F569F2D84AF8CB3FB5A /* MKBXTStaticHeartbeatModel.swift */; };
+		EF914BB4F309F1E33AD5EDFE /* MKBXTDFUModule.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46B136B45C7B573C7B30C12F /* MKBXTDFUModule.swift */; };
+		F072F13A50D7F2D14FB0EB91 /* bxt_slotConfigSelectedIcon@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = AA9D5EA968F11437D6A9D187 /* bxt_slotConfigSelectedIcon@2x.png */; };
+		F5B36249A1C4493819C6D35D /* bxt_settingTabBarItemSelected@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 9CD7129A051103BCB639A01D /* bxt_settingTabBarItemSelected@2x.png */; };
+		F76286CE63499CA0593EB77F /* bxt_about_logo@3x.png in Resources */ = {isa = PBXBuildFile; fileRef = 8537B2B4EE03148C1B47130B /* bxt_about_logo@3x.png */; };
+		FE2C458CFCAD1C1215353FAC /* bxt_littleBluePoint@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 460271BDAC668D2AE62F6DCE /* bxt_littleBluePoint@2x.png */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		045C63BD5EC54A29418D8308 /* bxt_scan_refreshIcon@3x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "bxt_scan_refreshIcon@3x.png"; sourceTree = "<group>"; };
+		0A627E5E6662651E23BEA937 /* bxt_aboutBottomIcon@2x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "bxt_aboutBottomIcon@2x.png"; sourceTree = "<group>"; };
+		11053F2A459C66203CD142AD /* MKBXTSlotFrameTypePickView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MKBXTSlotFrameTypePickView.swift; sourceTree = "<group>"; };
+		116A81152765A3FD3D6B012B /* MKBXTSettingController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MKBXTSettingController.swift; sourceTree = "<group>"; };
+		14F3B51AD8A83A06CD41D725 /* MKBXTTaskOperationID.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MKBXTTaskOperationID.swift; sourceTree = "<group>"; };
+		1D0AB4B6E5CC95BE709783DA /* bxt_slotAdvContent@2x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "bxt_slotAdvContent@2x.png"; sourceTree = "<group>"; };
+		1FC3CF85E4331A24DD196DC9 /* MKBXTConnectManager.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MKBXTConnectManager.swift; sourceTree = "<group>"; };
+		214C2F2CCE65F11277B001F9 /* bxt_about_logo@2x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "bxt_about_logo@2x.png"; sourceTree = "<group>"; };
+		232B766B99E228AF245C2179 /* MKBXTScanController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MKBXTScanController.swift; sourceTree = "<group>"; };
+		27801155E70C4FDA6B60C32D /* bxt_deviceTabBarItemSelected@3x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "bxt_deviceTabBarItemSelected@3x.png"; sourceTree = "<group>"; };
+		2CBBF39C9E9EBBC8A10C01E1 /* bxt_signalIcon@3x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "bxt_signalIcon@3x.png"; sourceTree = "<group>"; };
+		2FB7EC9AB1336634485595E6 /* MKBXTBaseBeacon.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MKBXTBaseBeacon.swift; sourceTree = "<group>"; };
+		33F4CC139DBCB643DAE56FCC /* MKBXTSlotBeaconCell.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MKBXTSlotBeaconCell.swift; sourceTree = "<group>"; };
+		36393840195D4362E3DE8140 /* MKBXTInputDodger.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MKBXTInputDodger.swift; sourceTree = "<group>"; };
+		3669E9701B8031BF973ECC2B /* bxt_signalIcon@2x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "bxt_signalIcon@2x.png"; sourceTree = "<group>"; };
+		37F2BC0CA587CF07BDA6ACE6 /* bxt_slotSaveIcon@3x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "bxt_slotSaveIcon@3x.png"; sourceTree = "<group>"; };
+		389B1C9FDB3E333A94D660B0 /* MKBXTSettingModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MKBXTSettingModel.swift; sourceTree = "<group>"; };
+		3C36CA5ED9D1FCA2B4270464 /* MKBXTRemoteReminderModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MKBXTRemoteReminderModel.swift; sourceTree = "<group>"; };
+		3C4FC43013585F709A55F52F /* MKBXTSlotParamCell.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MKBXTSlotParamCell.swift; sourceTree = "<group>"; };
+		3CAAB61D554193F95CE83A02 /* bxt_settingTabBarItemUnselected@2x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "bxt_settingTabBarItemUnselected@2x.png"; sourceTree = "<group>"; };
+		3FCBE5F17D09EF24BB24FB38 /* MKBXTSlotTagInfoCell.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MKBXTSlotTagInfoCell.swift; sourceTree = "<group>"; };
+		404CB3D63C9042EAC0B08BB8 /* MKBXTOperation.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MKBXTOperation.swift; sourceTree = "<group>"; };
+		41A08C34DEEB6BEA8C78AB1F /* LaunchScreen.storyboard */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = file.storyboard; path = LaunchScreen.storyboard; sourceTree = "<group>"; };
+		460271BDAC668D2AE62F6DCE /* bxt_littleBluePoint@2x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "bxt_littleBluePoint@2x.png"; sourceTree = "<group>"; };
+		46B136B45C7B573C7B30C12F /* MKBXTDFUModule.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MKBXTDFUModule.swift; sourceTree = "<group>"; };
+		4A1A285D1E35FDEE11680352 /* bxt_slotFrameType@3x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "bxt_slotFrameType@3x.png"; sourceTree = "<group>"; };
+		4D8A9F569F2D84AF8CB3FB5A /* MKBXTStaticHeartbeatModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MKBXTStaticHeartbeatModel.swift; sourceTree = "<group>"; };
+		4E25CB194B86ED8787AFB136 /* bxt_wifiGraySignalIcon@2x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "bxt_wifiGraySignalIcon@2x.png"; sourceTree = "<group>"; };
+		4FB4C9857C635CCAB5008431 /* bxt_threeAxisAcceLoadingIcon@2x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "bxt_threeAxisAcceLoadingIcon@2x.png"; sourceTree = "<group>"; };
+		52D3E921E290F1340A547705 /* MKBXTSlotTriggerCell.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MKBXTSlotTriggerCell.swift; sourceTree = "<group>"; };
+		532FCE7974B955AC3B9F8F32 /* MKBXTResources.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MKBXTResources.swift; sourceTree = "<group>"; };
+		5384BEDA3229EABA15ED8BCA /* bxt_slotSaveIcon@2x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "bxt_slotSaveIcon@2x.png"; sourceTree = "<group>"; };
+		5709CBFDDEC2BD6F6842FF6F /* bxt_slotConfigUnselectedIcon@2x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "bxt_slotConfigUnselectedIcon@2x.png"; sourceTree = "<group>"; };
+		572203FB6009078F9CAED1C1 /* MKBXTDeviceInfoController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MKBXTDeviceInfoController.swift; sourceTree = "<group>"; };
+		587146F482C2192DBE1586AE /* MKBXTSlotConfigController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MKBXTSlotConfigController.swift; sourceTree = "<group>"; };
+		5B4FCADA2955B97726F4E4A0 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		617AAE3835445CF715FEDB25 /* bxt_wifiGraySignalIcon@3x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "bxt_wifiGraySignalIcon@3x.png"; sourceTree = "<group>"; };
+		62050F5248D03412A336C1A2 /* bxt_slotParamsTriggerIcon@3x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "bxt_slotParamsTriggerIcon@3x.png"; sourceTree = "<group>"; };
+		657CE63D36E6F87359ED502D /* MKBXTInterface.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MKBXTInterface.swift; sourceTree = "<group>"; };
+		6602A6495EF9F0461A90C76D /* MKBXTSlotConfigDataModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MKBXTSlotConfigDataModel.swift; sourceTree = "<group>"; };
+		663C6A8322BCE0A88F2DAA1D /* MKBXTTabBarController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MKBXTTabBarController.swift; sourceTree = "<group>"; };
+		6894E4C83A6B821CE1877085 /* MKBXTTaskAdopter.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MKBXTTaskAdopter.swift; sourceTree = "<group>"; };
+		6B500788A522A86AF91C57E3 /* MKBXTRemoteReminderController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MKBXTRemoteReminderController.swift; sourceTree = "<group>"; };
+		6BEAFA8E98E9E23F24F8015D /* bxt_littleBluePoint@3x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "bxt_littleBluePoint@3x.png"; sourceTree = "<group>"; };
+		710EF446E81AC43B84E99026 /* bxt_scan_refreshIcon@2x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "bxt_scan_refreshIcon@2x.png"; sourceTree = "<group>"; };
+		7469BA85BEA38594E2DDAB03 /* MKBXTHallSensorHeaderView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MKBXTHallSensorHeaderView.swift; sourceTree = "<group>"; };
+		759BC7253C08CC20A65C0EC8 /* bxt_wifiSignalIcon@3x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "bxt_wifiSignalIcon@3x.png"; sourceTree = "<group>"; };
+		77116925C86EB77A48AB340D /* MKBXTScanInfoCellModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MKBXTScanInfoCellModel.swift; sourceTree = "<group>"; };
+		7A7D04F6AA1FD4E48AADED49 /* MKBXTScanDeviceInfoCell.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MKBXTScanDeviceInfoCell.swift; sourceTree = "<group>"; };
+		7DF4E3FD923172F02A4368CB /* MKBXTHallSensorModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MKBXTHallSensorModel.swift; sourceTree = "<group>"; };
+		7E4ADDB525B210DFD0CCCF9F /* MKBXTSlotTriggerViewAdopter.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MKBXTSlotTriggerViewAdopter.swift; sourceTree = "<group>"; };
+		81306442CBCB41B821AC8C64 /* MKBXTScanPageAdopter.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MKBXTScanPageAdopter.swift; sourceTree = "<group>"; };
+		831CCEC8989DD9818AB35E46 /* bxt_switchUnselectedIcon@3x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "bxt_switchUnselectedIcon@3x.png"; sourceTree = "<group>"; };
+		83E146998F8971CE84FDD946 /* MKBXTScanTagInfoCell.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MKBXTScanTagInfoCell.swift; sourceTree = "<group>"; };
+		8537B2B4EE03148C1B47130B /* bxt_about_logo@3x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "bxt_about_logo@3x.png"; sourceTree = "<group>"; };
+		8683B83D37CAC2616BD1B0F2 /* MKBXTSlotUIDCell.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MKBXTSlotUIDCell.swift; sourceTree = "<group>"; };
+		8BBCBFE571FB9FE4C94239D2 /* MKBXTQuickSwitchModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MKBXTQuickSwitchModel.swift; sourceTree = "<group>"; };
+		8BD0D05375D5F9200E610D19 /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		8C589C90FAC3914E4A72ED6C /* bxt_settingTabBarItemSelected@3x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "bxt_settingTabBarItemSelected@3x.png"; sourceTree = "<group>"; };
+		8E49FDFCE0AEDFC1AED860DE /* MKBXTSDKDataAdopter.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MKBXTSDKDataAdopter.swift; sourceTree = "<group>"; };
+		8E58F59A281CB4EED4CF6837 /* MKBXTDeviceInfoModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MKBXTDeviceInfoModel.swift; sourceTree = "<group>"; };
+		91DC5B343F6E53DB11D177C0 /* MKBXTRemoteReminderCell.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MKBXTRemoteReminderCell.swift; sourceTree = "<group>"; };
+		94986AFCEE081C4DD78A6B80 /* bxt_batteryHighest@2x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "bxt_batteryHighest@2x.png"; sourceTree = "<group>"; };
+		9A55B01980E09EA7C460FD28 /* bxt_wifiSignalIcon@2x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "bxt_wifiSignalIcon@2x.png"; sourceTree = "<group>"; };
+		9A5ACDB0CF9BB7DC2891FC91 /* bxt_slotTabBarItemUnselected@2x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "bxt_slotTabBarItemUnselected@2x.png"; sourceTree = "<group>"; };
+		9BD6CE663B4482274702EFCF /* MKBXTAboutController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MKBXTAboutController.swift; sourceTree = "<group>"; };
+		9C18D981E32EF6E9F114AD79 /* bxt_switchSelectedIcon@2x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "bxt_switchSelectedIcon@2x.png"; sourceTree = "<group>"; };
+		9CD7129A051103BCB639A01D /* bxt_settingTabBarItemSelected@2x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "bxt_settingTabBarItemSelected@2x.png"; sourceTree = "<group>"; };
+		9CF20DA6479828E05BFC93F9 /* bxt_deviceTabBarItemUnselected@2x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "bxt_deviceTabBarItemUnselected@2x.png"; sourceTree = "<group>"; };
+		9D12F0197AE7561FCDC7C47D /* bxt_slotFrameType@2x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "bxt_slotFrameType@2x.png"; sourceTree = "<group>"; };
+		9F04C3CD42BE42D8078F3AA3 /* MKBXTSensorConfigController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MKBXTSensorConfigController.swift; sourceTree = "<group>"; };
+		A5AE94E327609E0AA1381318 /* MKBXTScanFilterView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MKBXTScanFilterView.swift; sourceTree = "<group>"; };
+		AA9D5EA968F11437D6A9D187 /* bxt_slotConfigSelectedIcon@2x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "bxt_slotConfigSelectedIcon@2x.png"; sourceTree = "<group>"; };
+		AAA7C8833EA9E82D38043784 /* MKBXTPeripheral.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MKBXTPeripheral.swift; sourceTree = "<group>"; };
+		ABB2FA85370344E2C98146AD /* SceneDelegate.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		ACA25150417E54145B3D798F /* bxt_threeAxisAcceLoadingIcon@3x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "bxt_threeAxisAcceLoadingIcon@3x.png"; sourceTree = "<group>"; };
+		ADB413F37B9543AF9E1A84A3 /* MKBeaconXTagApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MKBeaconXTagApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AF41C74AFC278C6B32B09C49 /* MKBXTAccelerationHeaderView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MKBXTAccelerationHeaderView.swift; sourceTree = "<group>"; };
+		AFA19C7A3DCF1570C3CE05F6 /* bxt_slotAdvContent@3x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "bxt_slotAdvContent@3x.png"; sourceTree = "<group>"; };
+		AFA7AC1259259176016DC7DB /* bxt_deviceTabBarItemUnselected@3x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "bxt_deviceTabBarItemUnselected@3x.png"; sourceTree = "<group>"; };
+		B014D3DE525BF2DF12DD5912 /* MKBXTSlotController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MKBXTSlotController.swift; sourceTree = "<group>"; };
+		B07D941F147E588E5D39B93A /* bxt_settingTabBarItemUnselected@3x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "bxt_settingTabBarItemUnselected@3x.png"; sourceTree = "<group>"; };
+		B1CE9391785021CC868E76A9 /* MKBXTCentralManager.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MKBXTCentralManager.swift; sourceTree = "<group>"; };
+		B5AE03A58F36D5BA4D47AC24 /* bxt_aboutBottomIcon@3x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "bxt_aboutBottomIcon@3x.png"; sourceTree = "<group>"; };
+		BA8F66E3338E19A636159047 /* MKBXTSlotConfigDefines.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MKBXTSlotConfigDefines.swift; sourceTree = "<group>"; };
+		BAA15FB8936FEEAE844FD516 /* MKBXTHallSensorController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MKBXTHallSensorController.swift; sourceTree = "<group>"; };
+		BCD5AE8B3B9E6F5D8A0CADA8 /* MKBXTUpdateController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MKBXTUpdateController.swift; sourceTree = "<group>"; };
+		C34DD89792E99E93FA5982D4 /* MKBXTSlotURLCell.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MKBXTSlotURLCell.swift; sourceTree = "<group>"; };
+		C3EDFC0D5AE7296C75DEC53C /* MKBXTSDKDefines.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MKBXTSDKDefines.swift; sourceTree = "<group>"; };
+		C649ED38139CB2766A0B96DC /* bxt_deviceTabBarItemSelected@2x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "bxt_deviceTabBarItemSelected@2x.png"; sourceTree = "<group>"; };
+		CB9C9A4D65D02D192436016E /* bxt_slotTabBarItemSelected@3x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "bxt_slotTabBarItemSelected@3x.png"; sourceTree = "<group>"; };
+		CCA6BF991137EF36439AFF34 /* MKBXTStaticHeartbeatController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MKBXTStaticHeartbeatController.swift; sourceTree = "<group>"; };
+		D06D12A812B7DE6E11D5520F /* bxt_slotParamsTriggerIcon@2x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "bxt_slotParamsTriggerIcon@2x.png"; sourceTree = "<group>"; };
+		D6FB899AA6B3C959DB312AC4 /* bxt_slot_baseParams@2x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "bxt_slot_baseParams@2x.png"; sourceTree = "<group>"; };
+		D736845221991949327BE744 /* bxt_slot_baseParams@3x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "bxt_slot_baseParams@3x.png"; sourceTree = "<group>"; };
+		D76036D4BEE9FAE1B37E1359 /* MKBXTAccelerationController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MKBXTAccelerationController.swift; sourceTree = "<group>"; };
+		D79588ADBBB3C5D6735AE364 /* bxt_switchSelectedIcon@3x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "bxt_switchSelectedIcon@3x.png"; sourceTree = "<group>"; };
+		D97FD61D89DC8D9A9CE9ADD0 /* CBPeripheral+MKBXTAdd.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "CBPeripheral+MKBXTAdd.swift"; sourceTree = "<group>"; };
+		DAE34D65778AC395E2B9BC0B /* MKBXTQuickSwitchController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MKBXTQuickSwitchController.swift; sourceTree = "<group>"; };
+		DC5D528B25C14906780E1604 /* MKBXTSlotModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MKBXTSlotModel.swift; sourceTree = "<group>"; };
+		DF5A1FD3994DCCD465CDA79D /* AppDelegate.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		E3E9A0D26075EE4033D0668B /* bxt_slotConfigSelectedIcon@3x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "bxt_slotConfigSelectedIcon@3x.png"; sourceTree = "<group>"; };
+		E5539E91028C902192D1F468 /* bxt_scanRightAboutIcon@3x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "bxt_scanRightAboutIcon@3x.png"; sourceTree = "<group>"; };
+		E62D2F71DAE59D5DCCA89DE8 /* bxt_scanRightAboutIcon@2x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "bxt_scanRightAboutIcon@2x.png"; sourceTree = "<group>"; };
+		E7D14138BDBBE03382D85F10 /* bxt_slotConfigUnselectedIcon@3x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "bxt_slotConfigUnselectedIcon@3x.png"; sourceTree = "<group>"; };
+		EAA27FE88CE99709C3955BBB /* MKBXTAccelerationParamsCell.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MKBXTAccelerationParamsCell.swift; sourceTree = "<group>"; };
+		EDAB9BD50500EE1F576E785F /* bxt_batteryHighest@3x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "bxt_batteryHighest@3x.png"; sourceTree = "<group>"; };
+		F14240276619CCACBF69C46C /* bxt_slotTabBarItemUnselected@3x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "bxt_slotTabBarItemUnselected@3x.png"; sourceTree = "<group>"; };
+		F3AF1C58D89D2C9A5E49D42A /* MKBXTInterface+MKBXTConfig.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = "MKBXTInterface+MKBXTConfig.swift"; sourceTree = "<group>"; };
+		F48782C2F6D763E9DA8925FA /* bxt_switchUnselectedIcon@2x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "bxt_switchUnselectedIcon@2x.png"; sourceTree = "<group>"; };
+		F70693433F5271F283A07248 /* MKBXTAccelerationModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MKBXTAccelerationModel.swift; sourceTree = "<group>"; };
+		F9108A8F2E0954D9A54EF884 /* bxt_slotTabBarItemSelected@2x.png */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = image.png; path = "bxt_slotTabBarItemSelected@2x.png"; sourceTree = "<group>"; };
+		FB20F7E885BC43D60F4D3A82 /* MKBXTHallSensorStatusCell.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MKBXTHallSensorStatusCell.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		E9C89B75B40002EF0E773B7C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2B7504B86D90CDB1DC37230E /* Foundation.framework in Frameworks */,
+				4FB65BAAB9C9DEF3210AAA4D /* MKBaseSwiftModule in Frameworks */,
+				E4E8ED99D2410B378DD1DB76 /* MKSwiftBleModule in Frameworks */,
+				0FC54FC134269907441D078A /* MKSwiftCustomUI in Frameworks */,
+				C977861C5786D58831FA60F0 /* MKSwiftBeaconXCustomUI in Frameworks */,
+				3D68DB695DFABFB131A118B5 /* SnapKit in Frameworks */,
+				4B23828457A5D84E1C6820FA /* IQKeyboardManagerSwift in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		013FAED568418A9ACD56333C /* HallSensorPage */ = {
+			isa = PBXGroup;
+			children = (
+				01FB33DABD7033BABEA4D6D8 /* Controller */,
+				D3074339637B0A9AF3BA646C /* Model */,
+				7388693740FBBAD2CC980D0C /* View */,
+			);
+			path = HallSensorPage;
+			sourceTree = "<group>";
+		};
+		01FB33DABD7033BABEA4D6D8 /* Controller */ = {
+			isa = PBXGroup;
+			children = (
+				BAA15FB8936FEEAE844FD516 /* MKBXTHallSensorController.swift */,
+			);
+			path = Controller;
+			sourceTree = "<group>";
+		};
+		0CE28CBA2D4E0B4C164F8ED3 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				389B1C9FDB3E333A94D660B0 /* MKBXTSettingModel.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		0CF86878872888CC6DC87C4B /* SensorConfigPage */ = {
+			isa = PBXGroup;
+			children = (
+				74E599F8E946F3F6D63BC6FB /* Controller */,
+			);
+			path = SensorConfigPage;
+			sourceTree = "<group>";
+		};
+		0EB1F6C2CFD90F0F3CAF651B /* Controller */ = {
+			isa = PBXGroup;
+			children = (
+				DAE34D65778AC395E2B9BC0B /* MKBXTQuickSwitchController.swift */,
+			);
+			path = Controller;
+			sourceTree = "<group>";
+		};
+		115002E5527C0F233C3D5DAE /* Controller */ = {
+			isa = PBXGroup;
+			children = (
+				572203FB6009078F9CAED1C1 /* MKBXTDeviceInfoController.swift */,
+			);
+			path = Controller;
+			sourceTree = "<group>";
+		};
+		1A16F35B785F6C1179199A33 /* Controller */ = {
+			isa = PBXGroup;
+			children = (
+				B014D3DE525BF2DF12DD5912 /* MKBXTSlotController.swift */,
+			);
+			path = Controller;
+			sourceTree = "<group>";
+		};
+		1FFCDF261FF455868C324A36 /* RemoteReminderPage */ = {
+			isa = PBXGroup;
+			children = (
+				9FF3F274C4229942F9F50A29 /* Controller */,
+				DA327426B62146DB4119DA77 /* Model */,
+				52BB2EAA26D353DFE73579B2 /* View */,
+			);
+			path = RemoteReminderPage;
+			sourceTree = "<group>";
+		};
+		2441620D3B57FF4D5935388A /* Controller */ = {
+			isa = PBXGroup;
+			children = (
+				BCD5AE8B3B9E6F5D8A0CADA8 /* MKBXTUpdateController.swift */,
+			);
+			path = Controller;
+			sourceTree = "<group>";
+		};
+		24F84DD8FFC5E3A8B494BF20 /* UpdatePage */ = {
+			isa = PBXGroup;
+			children = (
+				2441620D3B57FF4D5935388A /* Controller */,
+				E9BDC0ACE638DBB206CACB48 /* Model */,
+			);
+			path = UpdatePage;
+			sourceTree = "<group>";
+		};
+		2DBB0BDFC26FC157AF5B019F /* View */ = {
+			isa = PBXGroup;
+			children = (
+				AF41C74AFC278C6B32B09C49 /* MKBXTAccelerationHeaderView.swift */,
+				EAA27FE88CE99709C3955BBB /* MKBXTAccelerationParamsCell.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		32A407C5146F5342CC116BF1 /* Functions */ = {
+			isa = PBXGroup;
+			children = (
+				5D695442F81BE6F5D6DFCA5F /* AboutPage */,
+				AF000C776343BE12F43E5D86 /* AccelerationPage */,
+				7C3C9859E4C03D2E729AA3F7 /* DeviceInfoPage */,
+				013FAED568418A9ACD56333C /* HallSensorPage */,
+				EFFCB5B01B9060E027BD74F9 /* QuickSwitchPage */,
+				1FFCDF261FF455868C324A36 /* RemoteReminderPage */,
+				AD8B414AA3FE51125EF6A008 /* ScanPage */,
+				0CF86878872888CC6DC87C4B /* SensorConfigPage */,
+				8876F29A9609ACE29AAAF0DC /* SettingPage */,
+				816A585C0740CDABC4114C79 /* SlotConfigPage */,
+				D23C4EB6CBF0900D53D47935 /* SlotPage */,
+				35E47FD8B92B0795EC0E58ED /* StaticHeartbeatPage */,
+				68BAC89CC3581E0CAC370B5D /* TabBarPage */,
+				24F84DD8FFC5E3A8B494BF20 /* UpdatePage */,
+			);
+			path = Functions;
+			sourceTree = "<group>";
+		};
+		35E47FD8B92B0795EC0E58ED /* StaticHeartbeatPage */ = {
+			isa = PBXGroup;
+			children = (
+				C8B5ADEF35EF869BA5CAEE51 /* Controller */,
+				624C81DE8B24F424FB6D0069 /* Model */,
+			);
+			path = StaticHeartbeatPage;
+			sourceTree = "<group>";
+		};
+		42F02CD9ACD56C01DD7227FB = {
+			isa = PBXGroup;
+			children = (
+				74D2A6466C14A11458F06866 /* Products */,
+				FEF11285D35D5F376F0047EF /* Frameworks */,
+				B9E4EE53378F5EE47EFEDC8A /* MKBeaconXTagApp */,
+				949289155787BD4B9FF62527 /* MKBeaconXTagSDK */,
+			);
+			sourceTree = "<group>";
+		};
+		4D71B5E546DEF3347AC5A66E /* ConnectManager */ = {
+			isa = PBXGroup;
+			children = (
+				1FC3CF85E4331A24DD196DC9 /* MKBXTConnectManager.swift */,
+			);
+			path = ConnectManager;
+			sourceTree = "<group>";
+		};
+		4DD4EA66D5807A917B4713FC /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				8BBCBFE571FB9FE4C94239D2 /* MKBXTQuickSwitchModel.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		52BB2EAA26D353DFE73579B2 /* View */ = {
+			isa = PBXGroup;
+			children = (
+				91DC5B343F6E53DB11D177C0 /* MKBXTRemoteReminderCell.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		5D695442F81BE6F5D6DFCA5F /* AboutPage */ = {
+			isa = PBXGroup;
+			children = (
+				83BF06EF536993CAD5DC848E /* Controller */,
+			);
+			path = AboutPage;
+			sourceTree = "<group>";
+		};
+		624C81DE8B24F424FB6D0069 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				4D8A9F569F2D84AF8CB3FB5A /* MKBXTStaticHeartbeatModel.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		68BAC89CC3581E0CAC370B5D /* TabBarPage */ = {
+			isa = PBXGroup;
+			children = (
+				91AFD9787FB79D0BCE393275 /* Controller */,
+			);
+			path = TabBarPage;
+			sourceTree = "<group>";
+		};
+		71C637AFDFE74059671D699E /* Expand */ = {
+			isa = PBXGroup;
+			children = (
+				36393840195D4362E3DE8140 /* MKBXTInputDodger.swift */,
+				532FCE7974B955AC3B9F8F32 /* MKBXTResources.swift */,
+			);
+			path = Expand;
+			sourceTree = "<group>";
+		};
+		7388693740FBBAD2CC980D0C /* View */ = {
+			isa = PBXGroup;
+			children = (
+				7469BA85BEA38594E2DDAB03 /* MKBXTHallSensorHeaderView.swift */,
+				FB20F7E885BC43D60F4D3A82 /* MKBXTHallSensorStatusCell.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		74D2A6466C14A11458F06866 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				ADB413F37B9543AF9E1A84A3 /* MKBeaconXTagApp.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		74E599F8E946F3F6D63BC6FB /* Controller */ = {
+			isa = PBXGroup;
+			children = (
+				9F04C3CD42BE42D8078F3AA3 /* MKBXTSensorConfigController.swift */,
+			);
+			path = Controller;
+			sourceTree = "<group>";
+		};
+		793BB7CE1C6AA082A8EA26F5 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				5B4FCADA2955B97726F4E4A0 /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		7C3C9859E4C03D2E729AA3F7 /* DeviceInfoPage */ = {
+			isa = PBXGroup;
+			children = (
+				115002E5527C0F233C3D5DAE /* Controller */,
+				A81440B8882E58068B0E8B24 /* Model */,
+			);
+			path = DeviceInfoPage;
+			sourceTree = "<group>";
+		};
+		7E6499733555D2AB1AC725E1 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				DC5D528B25C14906780E1604 /* MKBXTSlotModel.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		816A585C0740CDABC4114C79 /* SlotConfigPage */ = {
+			isa = PBXGroup;
+			children = (
+				CD5FB963D51188711C3375DD /* Adopter */,
+				9A04175A42E8F8CF055CAF77 /* Controller */,
+				B6FBBB9E6F5B825B6088566B /* Defines */,
+				D1B48EA5D65EB25B9C771E7E /* Model */,
+				9627FB324679E8F58D8DB7D7 /* View */,
+			);
+			path = SlotConfigPage;
+			sourceTree = "<group>";
+		};
+		83BF06EF536993CAD5DC848E /* Controller */ = {
+			isa = PBXGroup;
+			children = (
+				9BD6CE663B4482274702EFCF /* MKBXTAboutController.swift */,
+			);
+			path = Controller;
+			sourceTree = "<group>";
+		};
+		847D800E4E85F89A0EC5D87D /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				77116925C86EB77A48AB340D /* MKBXTScanInfoCellModel.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		854F89EB42A844D9DF3CD720 /* Adopter */ = {
+			isa = PBXGroup;
+			children = (
+				81306442CBCB41B821AC8C64 /* MKBXTScanPageAdopter.swift */,
+			);
+			path = Adopter;
+			sourceTree = "<group>";
+		};
+		8876F29A9609ACE29AAAF0DC /* SettingPage */ = {
+			isa = PBXGroup;
+			children = (
+				B870EB671CD066EB4DF3A187 /* Controller */,
+				0CE28CBA2D4E0B4C164F8ED3 /* Model */,
+			);
+			path = SettingPage;
+			sourceTree = "<group>";
+		};
+		8E94F8DFFC408CEE99B23AAA /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				0A627E5E6662651E23BEA937 /* bxt_aboutBottomIcon@2x.png */,
+				B5AE03A58F36D5BA4D47AC24 /* bxt_aboutBottomIcon@3x.png */,
+				214C2F2CCE65F11277B001F9 /* bxt_about_logo@2x.png */,
+				8537B2B4EE03148C1B47130B /* bxt_about_logo@3x.png */,
+				94986AFCEE081C4DD78A6B80 /* bxt_batteryHighest@2x.png */,
+				EDAB9BD50500EE1F576E785F /* bxt_batteryHighest@3x.png */,
+				C649ED38139CB2766A0B96DC /* bxt_deviceTabBarItemSelected@2x.png */,
+				27801155E70C4FDA6B60C32D /* bxt_deviceTabBarItemSelected@3x.png */,
+				9CF20DA6479828E05BFC93F9 /* bxt_deviceTabBarItemUnselected@2x.png */,
+				AFA7AC1259259176016DC7DB /* bxt_deviceTabBarItemUnselected@3x.png */,
+				460271BDAC668D2AE62F6DCE /* bxt_littleBluePoint@2x.png */,
+				6BEAFA8E98E9E23F24F8015D /* bxt_littleBluePoint@3x.png */,
+				E62D2F71DAE59D5DCCA89DE8 /* bxt_scanRightAboutIcon@2x.png */,
+				E5539E91028C902192D1F468 /* bxt_scanRightAboutIcon@3x.png */,
+				710EF446E81AC43B84E99026 /* bxt_scan_refreshIcon@2x.png */,
+				045C63BD5EC54A29418D8308 /* bxt_scan_refreshIcon@3x.png */,
+				9CD7129A051103BCB639A01D /* bxt_settingTabBarItemSelected@2x.png */,
+				8C589C90FAC3914E4A72ED6C /* bxt_settingTabBarItemSelected@3x.png */,
+				3CAAB61D554193F95CE83A02 /* bxt_settingTabBarItemUnselected@2x.png */,
+				B07D941F147E588E5D39B93A /* bxt_settingTabBarItemUnselected@3x.png */,
+				3669E9701B8031BF973ECC2B /* bxt_signalIcon@2x.png */,
+				2CBBF39C9E9EBBC8A10C01E1 /* bxt_signalIcon@3x.png */,
+				1D0AB4B6E5CC95BE709783DA /* bxt_slotAdvContent@2x.png */,
+				AFA19C7A3DCF1570C3CE05F6 /* bxt_slotAdvContent@3x.png */,
+				AA9D5EA968F11437D6A9D187 /* bxt_slotConfigSelectedIcon@2x.png */,
+				E3E9A0D26075EE4033D0668B /* bxt_slotConfigSelectedIcon@3x.png */,
+				5709CBFDDEC2BD6F6842FF6F /* bxt_slotConfigUnselectedIcon@2x.png */,
+				E7D14138BDBBE03382D85F10 /* bxt_slotConfigUnselectedIcon@3x.png */,
+				9D12F0197AE7561FCDC7C47D /* bxt_slotFrameType@2x.png */,
+				4A1A285D1E35FDEE11680352 /* bxt_slotFrameType@3x.png */,
+				D06D12A812B7DE6E11D5520F /* bxt_slotParamsTriggerIcon@2x.png */,
+				62050F5248D03412A336C1A2 /* bxt_slotParamsTriggerIcon@3x.png */,
+				5384BEDA3229EABA15ED8BCA /* bxt_slotSaveIcon@2x.png */,
+				37F2BC0CA587CF07BDA6ACE6 /* bxt_slotSaveIcon@3x.png */,
+				F9108A8F2E0954D9A54EF884 /* bxt_slotTabBarItemSelected@2x.png */,
+				CB9C9A4D65D02D192436016E /* bxt_slotTabBarItemSelected@3x.png */,
+				9A5ACDB0CF9BB7DC2891FC91 /* bxt_slotTabBarItemUnselected@2x.png */,
+				F14240276619CCACBF69C46C /* bxt_slotTabBarItemUnselected@3x.png */,
+				D6FB899AA6B3C959DB312AC4 /* bxt_slot_baseParams@2x.png */,
+				D736845221991949327BE744 /* bxt_slot_baseParams@3x.png */,
+				9C18D981E32EF6E9F114AD79 /* bxt_switchSelectedIcon@2x.png */,
+				D79588ADBBB3C5D6735AE364 /* bxt_switchSelectedIcon@3x.png */,
+				F48782C2F6D763E9DA8925FA /* bxt_switchUnselectedIcon@2x.png */,
+				831CCEC8989DD9818AB35E46 /* bxt_switchUnselectedIcon@3x.png */,
+				4FB4C9857C635CCAB5008431 /* bxt_threeAxisAcceLoadingIcon@2x.png */,
+				ACA25150417E54145B3D798F /* bxt_threeAxisAcceLoadingIcon@3x.png */,
+				4E25CB194B86ED8787AFB136 /* bxt_wifiGraySignalIcon@2x.png */,
+				617AAE3835445CF715FEDB25 /* bxt_wifiGraySignalIcon@3x.png */,
+				9A55B01980E09EA7C460FD28 /* bxt_wifiSignalIcon@2x.png */,
+				759BC7253C08CC20A65C0EC8 /* bxt_wifiSignalIcon@3x.png */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		91AFD9787FB79D0BCE393275 /* Controller */ = {
+			isa = PBXGroup;
+			children = (
+				663C6A8322BCE0A88F2DAA1D /* MKBXTTabBarController.swift */,
+			);
+			path = Controller;
+			sourceTree = "<group>";
+		};
+		949289155787BD4B9FF62527 /* MKBeaconXTagSDK */ = {
+			isa = PBXGroup;
+			children = (
+				D97FD61D89DC8D9A9CE9ADD0 /* CBPeripheral+MKBXTAdd.swift */,
+				2FB7EC9AB1336634485595E6 /* MKBXTBaseBeacon.swift */,
+				B1CE9391785021CC868E76A9 /* MKBXTCentralManager.swift */,
+				F3AF1C58D89D2C9A5E49D42A /* MKBXTInterface+MKBXTConfig.swift */,
+				657CE63D36E6F87359ED502D /* MKBXTInterface.swift */,
+				404CB3D63C9042EAC0B08BB8 /* MKBXTOperation.swift */,
+				AAA7C8833EA9E82D38043784 /* MKBXTPeripheral.swift */,
+				8E49FDFCE0AEDFC1AED860DE /* MKBXTSDKDataAdopter.swift */,
+				C3EDFC0D5AE7296C75DEC53C /* MKBXTSDKDefines.swift */,
+				6894E4C83A6B821CE1877085 /* MKBXTTaskAdopter.swift */,
+				14F3B51AD8A83A06CD41D725 /* MKBXTTaskOperationID.swift */,
+			);
+			name = MKBeaconXTagSDK;
+			path = SDK/Sources/MKBeaconXTag;
+			sourceTree = "<group>";
+		};
+		9627FB324679E8F58D8DB7D7 /* View */ = {
+			isa = PBXGroup;
+			children = (
+				33F4CC139DBCB643DAE56FCC /* MKBXTSlotBeaconCell.swift */,
+				11053F2A459C66203CD142AD /* MKBXTSlotFrameTypePickView.swift */,
+				3C4FC43013585F709A55F52F /* MKBXTSlotParamCell.swift */,
+				3FCBE5F17D09EF24BB24FB38 /* MKBXTSlotTagInfoCell.swift */,
+				52D3E921E290F1340A547705 /* MKBXTSlotTriggerCell.swift */,
+				8683B83D37CAC2616BD1B0F2 /* MKBXTSlotUIDCell.swift */,
+				C34DD89792E99E93FA5982D4 /* MKBXTSlotURLCell.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		9A04175A42E8F8CF055CAF77 /* Controller */ = {
+			isa = PBXGroup;
+			children = (
+				587146F482C2192DBE1586AE /* MKBXTSlotConfigController.swift */,
+			);
+			path = Controller;
+			sourceTree = "<group>";
+		};
+		9FF3F274C4229942F9F50A29 /* Controller */ = {
+			isa = PBXGroup;
+			children = (
+				6B500788A522A86AF91C57E3 /* MKBXTRemoteReminderController.swift */,
+			);
+			path = Controller;
+			sourceTree = "<group>";
+		};
+		A385056D9979E0966F7E5651 /* Controller */ = {
+			isa = PBXGroup;
+			children = (
+				D76036D4BEE9FAE1B37E1359 /* MKBXTAccelerationController.swift */,
+			);
+			path = Controller;
+			sourceTree = "<group>";
+		};
+		A81440B8882E58068B0E8B24 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				8E58F59A281CB4EED4CF6837 /* MKBXTDeviceInfoModel.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		AD8B414AA3FE51125EF6A008 /* ScanPage */ = {
+			isa = PBXGroup;
+			children = (
+				854F89EB42A844D9DF3CD720 /* Adopter */,
+				E9D9146ED521A688384BE285 /* Controller */,
+				847D800E4E85F89A0EC5D87D /* Model */,
+				C8FB88B54B1667F6ACE15905 /* View */,
+			);
+			path = ScanPage;
+			sourceTree = "<group>";
+		};
+		AF000C776343BE12F43E5D86 /* AccelerationPage */ = {
+			isa = PBXGroup;
+			children = (
+				A385056D9979E0966F7E5651 /* Controller */,
+				FC8E76C97C89EA5206FD8CD0 /* Model */,
+				2DBB0BDFC26FC157AF5B019F /* View */,
+			);
+			path = AccelerationPage;
+			sourceTree = "<group>";
+		};
+		B6FBBB9E6F5B825B6088566B /* Defines */ = {
+			isa = PBXGroup;
+			children = (
+				BA8F66E3338E19A636159047 /* MKBXTSlotConfigDefines.swift */,
+			);
+			path = Defines;
+			sourceTree = "<group>";
+		};
+		B870EB671CD066EB4DF3A187 /* Controller */ = {
+			isa = PBXGroup;
+			children = (
+				116A81152765A3FD3D6B012B /* MKBXTSettingController.swift */,
+			);
+			path = Controller;
+			sourceTree = "<group>";
+		};
+		B9E4EE53378F5EE47EFEDC8A /* MKBeaconXTagApp */ = {
+			isa = PBXGroup;
+			children = (
+				DF5A1FD3994DCCD465CDA79D /* AppDelegate.swift */,
+				8BD0D05375D5F9200E610D19 /* Assets.xcassets */,
+				D9BFFF26F6EB985CAB84F76A /* Base.lproj */,
+				4D71B5E546DEF3347AC5A66E /* ConnectManager */,
+				71C637AFDFE74059671D699E /* Expand */,
+				32A407C5146F5342CC116BF1 /* Functions */,
+				8E94F8DFFC408CEE99B23AAA /* Resources */,
+				ABB2FA85370344E2C98146AD /* SceneDelegate.swift */,
+			);
+			path = MKBeaconXTagApp;
+			sourceTree = "<group>";
+		};
+		C8B5ADEF35EF869BA5CAEE51 /* Controller */ = {
+			isa = PBXGroup;
+			children = (
+				CCA6BF991137EF36439AFF34 /* MKBXTStaticHeartbeatController.swift */,
+			);
+			path = Controller;
+			sourceTree = "<group>";
+		};
+		C8FB88B54B1667F6ACE15905 /* View */ = {
+			isa = PBXGroup;
+			children = (
+				7A7D04F6AA1FD4E48AADED49 /* MKBXTScanDeviceInfoCell.swift */,
+				A5AE94E327609E0AA1381318 /* MKBXTScanFilterView.swift */,
+				83E146998F8971CE84FDD946 /* MKBXTScanTagInfoCell.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		CD5FB963D51188711C3375DD /* Adopter */ = {
+			isa = PBXGroup;
+			children = (
+				7E4ADDB525B210DFD0CCCF9F /* MKBXTSlotTriggerViewAdopter.swift */,
+			);
+			path = Adopter;
+			sourceTree = "<group>";
+		};
+		D1B48EA5D65EB25B9C771E7E /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				6602A6495EF9F0461A90C76D /* MKBXTSlotConfigDataModel.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		D23C4EB6CBF0900D53D47935 /* SlotPage */ = {
+			isa = PBXGroup;
+			children = (
+				1A16F35B785F6C1179199A33 /* Controller */,
+				7E6499733555D2AB1AC725E1 /* Model */,
+			);
+			path = SlotPage;
+			sourceTree = "<group>";
+		};
+		D3074339637B0A9AF3BA646C /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				7DF4E3FD923172F02A4368CB /* MKBXTHallSensorModel.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		D9BFFF26F6EB985CAB84F76A /* Base.lproj */ = {
+			isa = PBXGroup;
+			children = (
+				41A08C34DEEB6BEA8C78AB1F /* LaunchScreen.storyboard */,
+			);
+			path = Base.lproj;
+			sourceTree = "<group>";
+		};
+		DA327426B62146DB4119DA77 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				3C36CA5ED9D1FCA2B4270464 /* MKBXTRemoteReminderModel.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		E9BDC0ACE638DBB206CACB48 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				46B136B45C7B573C7B30C12F /* MKBXTDFUModule.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		E9D9146ED521A688384BE285 /* Controller */ = {
+			isa = PBXGroup;
+			children = (
+				232B766B99E228AF245C2179 /* MKBXTScanController.swift */,
+			);
+			path = Controller;
+			sourceTree = "<group>";
+		};
+		EFFCB5B01B9060E027BD74F9 /* QuickSwitchPage */ = {
+			isa = PBXGroup;
+			children = (
+				0EB1F6C2CFD90F0F3CAF651B /* Controller */,
+				4DD4EA66D5807A917B4713FC /* Model */,
+			);
+			path = QuickSwitchPage;
+			sourceTree = "<group>";
+		};
+		FC8E76C97C89EA5206FD8CD0 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				F70693433F5271F283A07248 /* MKBXTAccelerationModel.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		FEF11285D35D5F376F0047EF /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				793BB7CE1C6AA082A8EA26F5 /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		DA0FA9F593D6019BCD693D72 /* MKBeaconXTagApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 270221B7F86FFA773FA15A52 /* Build configuration list for PBXNativeTarget "MKBeaconXTagApp" */;
+			buildPhases = (
+				57114D568DAD77D96C5E303A /* Sources */,
+				E9C89B75B40002EF0E773B7C /* Frameworks */,
+				D909E4F5FD5BCC84AFFCD86C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MKBeaconXTagApp;
+			packageProductDependencies = (
+				B4E67C047EFE0BCD4FCD6384 /* MKBaseSwiftModule */,
+				0A50ABE0A14C14FAA537D822 /* MKSwiftBleModule */,
+				FC55D1512C7F6D251F6242FA /* MKSwiftCustomUI */,
+				98F6C23A116E259D46F62C93 /* MKSwiftBeaconXCustomUI */,
+				44CE4AC8C88E50BB49FA776E /* SnapKit */,
+				21C14A61C6D342DB48F4E2DF /* IQKeyboardManagerSwift */,
+			);
+			productName = MKBeaconXTagApp;
+			productReference = ADB413F37B9543AF9E1A84A3 /* MKBeaconXTagApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		CAB297F4BCC6E9F31DF5C404 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1630;
+			};
+			buildConfigurationList = AB139B96144F3345741B04A2 /* Build configuration list for PBXProject "MKBeaconXTagApp" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 42F02CD9ACD56C01DD7227FB;
+			packageReferences = (
+				DCD82985A61D2715E978B832 /* XCRemoteSwiftPackageReference "MKBaseSwiftModule" */,
+				11D743F601A0A6C6D82F9CBC /* XCRemoteSwiftPackageReference "MKSwiftBleModule" */,
+				7D8E96AB517EA5123BEBED04 /* XCRemoteSwiftPackageReference "MKSwiftCustomUI" */,
+				6C50BEE4FD97436146352957 /* XCRemoteSwiftPackageReference "MKSwiftBeaconXCustomUI" */,
+				128D1B5CCFBB0C69BDF1FE2D /* XCRemoteSwiftPackageReference "SnapKit" */,
+				4BB68C0CC74AE87551D5893D /* XCRemoteSwiftPackageReference "IQKeyboardManager" */,
+			);
+			productRefGroup = 74D2A6466C14A11458F06866 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				DA0FA9F593D6019BCD693D72 /* MKBeaconXTagApp */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		D909E4F5FD5BCC84AFFCD86C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1CD6545FC8A4D61F5439B0C5 /* Assets.xcassets in Resources */,
+				34FFCA6742B66F7A33650786 /* LaunchScreen.storyboard in Resources */,
+				C192C8C2294C776B4CFA4B23 /* bxt_aboutBottomIcon@2x.png in Resources */,
+				B27DD56391001C00A3A687DF /* bxt_aboutBottomIcon@3x.png in Resources */,
+				BB3A7CCABE80FA3C8AFE4A8F /* bxt_about_logo@2x.png in Resources */,
+				F76286CE63499CA0593EB77F /* bxt_about_logo@3x.png in Resources */,
+				CA9ACFD46AFD918C410A03A8 /* bxt_batteryHighest@2x.png in Resources */,
+				B648C5376E1BF89496DDA56F /* bxt_batteryHighest@3x.png in Resources */,
+				3C21EBF961EB689F7C9EC9D7 /* bxt_deviceTabBarItemSelected@2x.png in Resources */,
+				D28AA62360DF5D9B38C94BE8 /* bxt_deviceTabBarItemSelected@3x.png in Resources */,
+				C265AED9AED99B68C1EF33C8 /* bxt_deviceTabBarItemUnselected@2x.png in Resources */,
+				35273E4DFBEA4D9DAD5903FF /* bxt_deviceTabBarItemUnselected@3x.png in Resources */,
+				FE2C458CFCAD1C1215353FAC /* bxt_littleBluePoint@2x.png in Resources */,
+				34E61850AED690102EAEB177 /* bxt_littleBluePoint@3x.png in Resources */,
+				5216F12B96008C02FC443629 /* bxt_scanRightAboutIcon@2x.png in Resources */,
+				4532CE2D786C1AA1616AC367 /* bxt_scanRightAboutIcon@3x.png in Resources */,
+				CD652F0B65633D3C715A1C96 /* bxt_scan_refreshIcon@2x.png in Resources */,
+				629421882785F6D671A12955 /* bxt_scan_refreshIcon@3x.png in Resources */,
+				F5B36249A1C4493819C6D35D /* bxt_settingTabBarItemSelected@2x.png in Resources */,
+				B832CC9BF062A27B8F9096F5 /* bxt_settingTabBarItemSelected@3x.png in Resources */,
+				83906185BFE5C7E0FDCA4B7E /* bxt_settingTabBarItemUnselected@2x.png in Resources */,
+				D4B1B1B005C14DB4CAB074B7 /* bxt_settingTabBarItemUnselected@3x.png in Resources */,
+				1FCC13CC41435AF0E8885F37 /* bxt_signalIcon@2x.png in Resources */,
+				0E2ECE78AD293ACF1EBD4757 /* bxt_signalIcon@3x.png in Resources */,
+				BCB69ADE39C1F0184A1452C3 /* bxt_slotAdvContent@2x.png in Resources */,
+				1FD2AE404A04FEC97E317364 /* bxt_slotAdvContent@3x.png in Resources */,
+				F072F13A50D7F2D14FB0EB91 /* bxt_slotConfigSelectedIcon@2x.png in Resources */,
+				8FA5A95C619B67AC4541CEDE /* bxt_slotConfigSelectedIcon@3x.png in Resources */,
+				272A2EDC415A56E3633AC13B /* bxt_slotConfigUnselectedIcon@2x.png in Resources */,
+				DE4C745CF1AC706202248ED3 /* bxt_slotConfigUnselectedIcon@3x.png in Resources */,
+				1E49032A20677056FCDE2CB1 /* bxt_slotFrameType@2x.png in Resources */,
+				3C76D5A1B12B1D42D93F7D44 /* bxt_slotFrameType@3x.png in Resources */,
+				EB0793690C9A96E91B6ACDB8 /* bxt_slotParamsTriggerIcon@2x.png in Resources */,
+				B1921F71031DA91B80C0B400 /* bxt_slotParamsTriggerIcon@3x.png in Resources */,
+				EAA2339A878E692942E402DB /* bxt_slotSaveIcon@2x.png in Resources */,
+				C89712011DE1BE224A2BB3E4 /* bxt_slotSaveIcon@3x.png in Resources */,
+				BF50BFD7C9C1DD907CF0BE3F /* bxt_slotTabBarItemSelected@2x.png in Resources */,
+				4953BDD931B639D180FFB91E /* bxt_slotTabBarItemSelected@3x.png in Resources */,
+				4B0986376DF45682598CC523 /* bxt_slotTabBarItemUnselected@2x.png in Resources */,
+				A2ED5C9020754F92591AA57D /* bxt_slotTabBarItemUnselected@3x.png in Resources */,
+				CBFF47DBCABD406117FF0423 /* bxt_slot_baseParams@2x.png in Resources */,
+				0D9683ADBC77AF2782FCBC3F /* bxt_slot_baseParams@3x.png in Resources */,
+				02508DE673BC430733FF8CB3 /* bxt_switchSelectedIcon@2x.png in Resources */,
+				9A6E537607979AFF3E9FF056 /* bxt_switchSelectedIcon@3x.png in Resources */,
+				C06DC0745B29B657A82DF9FB /* bxt_switchUnselectedIcon@2x.png in Resources */,
+				3C8ACDF93BC81B155BA02223 /* bxt_switchUnselectedIcon@3x.png in Resources */,
+				425390442AB809BEB11932AC /* bxt_threeAxisAcceLoadingIcon@2x.png in Resources */,
+				41B0837751AA26FA283D1E3C /* bxt_threeAxisAcceLoadingIcon@3x.png in Resources */,
+				4ABB4FB63435F07600BBC1FD /* bxt_wifiGraySignalIcon@2x.png in Resources */,
+				3316D4155EC9B19DCBCAE51D /* bxt_wifiGraySignalIcon@3x.png in Resources */,
+				D187CC4893BD691D10A7848B /* bxt_wifiSignalIcon@2x.png in Resources */,
+				2432E95A947FA55096728E5F /* bxt_wifiSignalIcon@3x.png in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		57114D568DAD77D96C5E303A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6347F827FA82A499AE8E7FB5 /* AppDelegate.swift in Sources */,
+				56E762C1F4FE0924232D4DEC /* MKBXTConnectManager.swift in Sources */,
+				843A9F79FF7269373C6BEE93 /* MKBXTInputDodger.swift in Sources */,
+				6DA11CD6D2887388C1F448DC /* MKBXTResources.swift in Sources */,
+				CB78D08B2436717C78B3E4B0 /* MKBXTAboutController.swift in Sources */,
+				08DB00D1AB7042D1E0BE1F0F /* MKBXTAccelerationController.swift in Sources */,
+				7332D327324E3ADADD42F42A /* MKBXTAccelerationModel.swift in Sources */,
+				89D5887A5C968F77A28E3E2E /* MKBXTAccelerationHeaderView.swift in Sources */,
+				472A72EB926293CF78150CD4 /* MKBXTAccelerationParamsCell.swift in Sources */,
+				8496C155892F527C3AF65F49 /* MKBXTDeviceInfoController.swift in Sources */,
+				A2F3B324F0797450C4FDCDED /* MKBXTDeviceInfoModel.swift in Sources */,
+				68FE900E17ADE74E2FB7CC9A /* MKBXTHallSensorController.swift in Sources */,
+				6976408B2B62EB8C58E50748 /* MKBXTHallSensorModel.swift in Sources */,
+				D3D41D50C111A8414B3FC1B2 /* MKBXTHallSensorHeaderView.swift in Sources */,
+				D27F545DE3C0257E0C97E645 /* MKBXTHallSensorStatusCell.swift in Sources */,
+				2F1A43810C4407637EB42C4F /* MKBXTQuickSwitchController.swift in Sources */,
+				502AD50CBFA77FD4742403F0 /* MKBXTQuickSwitchModel.swift in Sources */,
+				309104BED789B0456AA8B5C8 /* MKBXTRemoteReminderController.swift in Sources */,
+				72F1C9887E8A2BB42C1F91B6 /* MKBXTRemoteReminderModel.swift in Sources */,
+				9AC71D107993C65AC29D155F /* MKBXTRemoteReminderCell.swift in Sources */,
+				3DC3AEAFDD8981DE508389B6 /* MKBXTScanPageAdopter.swift in Sources */,
+				E957E7D4E06A9701FBFE2407 /* MKBXTScanController.swift in Sources */,
+				30C5584F40F5261DE8A0469E /* MKBXTScanInfoCellModel.swift in Sources */,
+				38141326B201699EA8D64F8D /* MKBXTScanDeviceInfoCell.swift in Sources */,
+				7BAD2CBB47852586219B1374 /* MKBXTScanFilterView.swift in Sources */,
+				20FD19E3B3E96877EBE2F0E0 /* MKBXTScanTagInfoCell.swift in Sources */,
+				337BE5864DC3E48A635AE114 /* MKBXTSensorConfigController.swift in Sources */,
+				92C854AEAC94138CCBC36B83 /* MKBXTSettingController.swift in Sources */,
+				5240D4E4DD05C21E24DB14A9 /* MKBXTSettingModel.swift in Sources */,
+				14F08EE92CC2F7A99A4BDB27 /* MKBXTSlotTriggerViewAdopter.swift in Sources */,
+				632EC3CAB437E579F9969AA7 /* MKBXTSlotConfigController.swift in Sources */,
+				16E2CFE63A610D8547020BCA /* MKBXTSlotConfigDefines.swift in Sources */,
+				2B8FDDFF503B06D6C52CF023 /* MKBXTSlotConfigDataModel.swift in Sources */,
+				089AF468B38D3A6537D7546D /* MKBXTSlotBeaconCell.swift in Sources */,
+				E16A1D19962C712FB42DA00A /* MKBXTSlotFrameTypePickView.swift in Sources */,
+				6495269C3D0884020E19C853 /* MKBXTSlotParamCell.swift in Sources */,
+				5B4FA994A92383E7156514A4 /* MKBXTSlotTagInfoCell.swift in Sources */,
+				C68671A42CFF53FBBCA894DD /* MKBXTSlotTriggerCell.swift in Sources */,
+				7B333D14A07010149530897B /* MKBXTSlotUIDCell.swift in Sources */,
+				72DD6C96AB24EA8E56F5081C /* MKBXTSlotURLCell.swift in Sources */,
+				2F5AF243EE9E9C28082BAC41 /* MKBXTSlotController.swift in Sources */,
+				7C7EC1F8D86D24A664D0C113 /* MKBXTSlotModel.swift in Sources */,
+				8B4F953924A1ECE76424A3C2 /* MKBXTStaticHeartbeatController.swift in Sources */,
+				ED67BA6E70149CCE74FE4CA5 /* MKBXTStaticHeartbeatModel.swift in Sources */,
+				6C948D6AE2D3191F70B93909 /* MKBXTTabBarController.swift in Sources */,
+				DAD52C8776FC38A09C671B5A /* MKBXTUpdateController.swift in Sources */,
+				EF914BB4F309F1E33AD5EDFE /* MKBXTDFUModule.swift in Sources */,
+				2141C6ABE8A74C7192A8A0F8 /* SceneDelegate.swift in Sources */,
+				197FF815236E5D6D4964AB42 /* CBPeripheral+MKBXTAdd.swift in Sources */,
+				4A19F73B54326FFD38EA2876 /* MKBXTBaseBeacon.swift in Sources */,
+				AA89B935A50FCE9AD236A71D /* MKBXTCentralManager.swift in Sources */,
+				D3D3A1039EB608487720741B /* MKBXTInterface+MKBXTConfig.swift in Sources */,
+				5453740CD9A6F8C0DE420F04 /* MKBXTInterface.swift in Sources */,
+				2FEBE17B8F134A977ACF84EE /* MKBXTOperation.swift in Sources */,
+				36797EC8D706F126D4F59846 /* MKBXTPeripheral.swift in Sources */,
+				4371A94CDD6BC3027AD4C21A /* MKBXTSDKDataAdopter.swift in Sources */,
+				6F3D9D60F5AF80EA49D3804A /* MKBXTSDKDefines.swift in Sources */,
+				7D1F6F5F29D7A7D7F4AD2A0A /* MKBXTTaskAdopter.swift in Sources */,
+				AA90A5851ABE869AC95F900B /* MKBXTTaskOperationID.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		19E04503110787B864F49842 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = R558LEUW2T;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = MKBeaconXTagApp/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.moko.MKBeaconXTagApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		80872AB88F6B8E74DC640047 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = R558LEUW2T;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = MKBeaconXTagApp/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.moko.MKBeaconXTagApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		C723FB8FA52E2C1BF2B1C4A1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		DCF06F042DAEB243BE207895 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		270221B7F86FFA773FA15A52 /* Build configuration list for PBXNativeTarget "MKBeaconXTagApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				19E04503110787B864F49842 /* Release */,
+				80872AB88F6B8E74DC640047 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AB139B96144F3345741B04A2 /* Build configuration list for PBXProject "MKBeaconXTagApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C723FB8FA52E2C1BF2B1C4A1 /* Debug */,
+				DCF06F042DAEB243BE207895 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		11D743F601A0A6C6D82F9CBC /* XCRemoteSwiftPackageReference "MKSwiftBleModule" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/MOKO-iOS-Base-Library/MKSwiftBleModule.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.1.3;
+			};
+		};
+		128D1B5CCFBB0C69BDF1FE2D /* XCRemoteSwiftPackageReference "SnapKit" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/SnapKit/SnapKit.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.6.0;
+			};
+		};
+		4BB68C0CC74AE87551D5893D /* XCRemoteSwiftPackageReference "IQKeyboardManager" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/hackiftekhar/IQKeyboardManager.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 7.0.0;
+			};
+		};
+		6C50BEE4FD97436146352957 /* XCRemoteSwiftPackageReference "MKSwiftBeaconXCustomUI" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/MOKO-iOS-Base-Library/MKSwiftBeaconXCustomUI.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.0.0;
+			};
+		};
+		7D8E96AB517EA5123BEBED04 /* XCRemoteSwiftPackageReference "MKSwiftCustomUI" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/MOKO-iOS-Base-Library/MKSwiftCustomUI.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.0.10;
+			};
+		};
+		DCD82985A61D2715E978B832 /* XCRemoteSwiftPackageReference "MKBaseSwiftModule" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/MOKO-iOS-Base-Library/MKBaseSwiftModule.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.1.2;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		0A50ABE0A14C14FAA537D822 /* MKSwiftBleModule */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 11D743F601A0A6C6D82F9CBC /* XCRemoteSwiftPackageReference "MKSwiftBleModule" */;
+			productName = MKSwiftBleModule;
+		};
+		21C14A61C6D342DB48F4E2DF /* IQKeyboardManagerSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 4BB68C0CC74AE87551D5893D /* XCRemoteSwiftPackageReference "IQKeyboardManager" */;
+			productName = IQKeyboardManagerSwift;
+		};
+		44CE4AC8C88E50BB49FA776E /* SnapKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 128D1B5CCFBB0C69BDF1FE2D /* XCRemoteSwiftPackageReference "SnapKit" */;
+			productName = SnapKit;
+		};
+		98F6C23A116E259D46F62C93 /* MKSwiftBeaconXCustomUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 6C50BEE4FD97436146352957 /* XCRemoteSwiftPackageReference "MKSwiftBeaconXCustomUI" */;
+			productName = MKSwiftBeaconXCustomUI;
+		};
+		B4E67C047EFE0BCD4FCD6384 /* MKBaseSwiftModule */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = DCD82985A61D2715E978B832 /* XCRemoteSwiftPackageReference "MKBaseSwiftModule" */;
+			productName = MKBaseSwiftModule;
+		};
+		FC55D1512C7F6D251F6242FA /* MKSwiftCustomUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 7D8E96AB517EA5123BEBED04 /* XCRemoteSwiftPackageReference "MKSwiftCustomUI" */;
+			productName = MKSwiftCustomUI;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = CAB297F4BCC6E9F31DF5C404 /* Project object */;
+}
