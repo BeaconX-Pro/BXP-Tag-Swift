@@ -1,136 +1,229 @@
-# MK Tag iOS SDK（Swift）
+# MK BeaconX Tag iOS SDK (Swift)
 
-本仓库包含两个部分：
+Swift SDK and example application for **MK BeaconX Tag** Bluetooth beacons.
 
-| 目录 | 说明 |
+This repository contains two parts:
+
+| Path | Description |
 | --- | --- |
-| `MKBeaconXTagApp.xcodeproj` / `MKBeaconXTagApp/` | 可直接运行、可调试的 Xcode 示例工程，包含扫描、连接、SLOT 配置、传感器、设置、DFU 等全部功能页面 |
-| `SDK/` | 独立可交付给客户的 Swift Package，只包含设备通信与协议解析，不含任何业务 UI |
+| `MKBeaconXTagApp.xcodeproj` / `MKBeaconXTagApp/` | A ready-to-run, debuggable Xcode example app with the complete feature set: scanning, connection, slot configuration, sensors, static heartbeat, quick switch, settings, device information and DFU |
+| `SDK/` | A standalone Swift Package that only contains device communication and protocol parsing, with no business UI. This is the part delivered to customers |
 
-## 一、运行示例工程
+The SDK is a one-to-one Swift port of the original Objective-C module: protocol commands, validation rules, read/write ordering, UI strings, layouts and image assets are preserved. Only the CTMediator / Target routing layer was intentionally left out.
 
-1. 用 Xcode 打开 `MKBeaconXTagApp.xcodeproj`；
-2. 选择 `MKBeaconXTagApp` scheme 和任意 iOS 18+ 真机；
-3. 蓝牙扫描需要真机，模拟器可正常启动但搜不到设备。
+- Repository: <https://github.com/BeaconX-Pro/BXP-Tag-Swift>
+- SDK source: `SDK/Sources/MKBeaconXTag`
+- Minimum iOS version: iOS 18.0, Xcode 16 or later
 
-工程使用 Swift Package Manager 依赖以下基础库，首次打开会自动拉取：
+## Requirements
 
-- MKBaseSwiftModule 1.1.2+
-- MKSwiftBleModule 1.1.3+
-- MKSwiftCustomUI 1.0.10+
-- MKSwiftBeaconXCustomUI 1.0.0+
-- SnapKit 5.6.0+
-- IQKeyboardManagerSwift 7.0.0+（键盘避让与点击空白收起）
+| Item | Version |
+| --- | --- |
+| iOS | 18.0+ |
+| Xcode | 16.0+ |
+| Swift | 6.0 |
 
-## 二、SDK 接入（客户）
+## 1. Run the example app
 
-SDK 源码位于 `SDK/Sources/MKBeaconXTag`，运行环境 iOS 18+、Xcode 16+。
+1. Open `MKBeaconXTagApp.xcodeproj` in Xcode.
+2. Select the `MKBeaconXTagApp` scheme and any iOS 18+ device.
+3. Bluetooth scanning requires a real device. The app launches on the Simulator, but no beacon can be discovered there.
 
-### 方式 1：Swift Package Manager（推荐）
+The example app uses Swift Package Manager. All dependencies are resolved automatically on first open:
 
-把 `SDK` 目录作为本地 package 加入客户工程：
+| Package | Version |
+| --- | --- |
+| MKBaseSwiftModule | 1.1.2+ |
+| MKSwiftBleModule | 1.1.3+ |
+| MKSwiftCustomUI | 1.0.10+ |
+| MKSwiftBeaconXCustomUI | 1.0.0+ |
+| SnapKit | 5.6.0+ |
+| IQKeyboardManagerSwift | 7.0.0+ |
+
+## 2. Add the SDK to your app
+
+The repository exposes the SDK at its root, so the whole repository can be used as a Swift Package dependency directly.
+
+### Option A: Xcode
+
+1. Select **File > Add Package Dependencies…**.
+2. Enter the repository URL:
+
+   ```
+   https://github.com/BeaconX-Pro/BXP-Tag-Swift.git
+   ```
+
+3. Add the **MKBeaconXTag** product to your app target.
+
+### Option B: Package.swift
 
 ```swift
-.package(path: "../SDK")
+dependencies: [
+    .package(url: "https://github.com/BeaconX-Pro/BXP-Tag-Swift.git", branch: "main")
+],
+targets: [
+    .target(
+        name: "YourApp",
+        dependencies: [
+            .product(name: "MKBeaconXTag", package: "BXP-Tag-Swift")
+        ]
+    )
+]
 ```
 
-或把 `SDK` 目录推送到客户可访问的 Git 仓库后：
+Pin to a release tag once available:
 
 ```swift
-.package(url: "https://your-git-host/MKBeaconXTag.git", from: "1.0.0")
+.package(url: "https://github.com/BeaconX-Pro/BXP-Tag-Swift.git", from: "1.0.0")
 ```
 
-SDK 只依赖一个基础库，客户工程需同时加入：
+The SDK has a single external dependency, which Swift Package Manager resolves for you:
 
 ```swift
 .package(url: "https://github.com/MOKO-iOS-Base-Library/MKSwiftBleModule.git", from: "1.1.3")
 ```
 
-### 方式 2：源码方式
+### Option C: Source files
 
-把 `SDK/Sources/MKBeaconXTag` 整个目录拖入客户工程 target，并同样通过 SPM 引入 `MKSwiftBleModule`。
+Copy `SDK/Sources/MKBeaconXTag` into your project and add `MKSwiftBleModule` through Swift Package Manager as shown above.
 
-### Info.plist 权限
+### Bluetooth permissions
+
+Add the following keys to your `Info.plist`:
 
 ```xml
 <key>NSBluetoothAlwaysUsageDescription</key>
-<string>需要蓝牙与设备通信</string>
+<string>Your app needs Bluetooth to communicate with the device.</string>
 <key>NSBluetoothPeripheralUsageDescription</key>
-<string>需要蓝牙与设备通信</string>
+<string>Your app needs Bluetooth to communicate with the device.</string>
 ```
 
-## 三、SDK 使用流程
+## 3. Use the SDK
 
-### 1. 扫描
+### 3.1 Scan for devices
 
 ```swift
 import MKBeaconXTag
 
 MKBXTCentralManager.shared.delegate = self
+MKBXTCentralManager.shared.startScan()
 
 func mk_bxt_receiveBeacon(_ beaconList: [MKBXTBaseBeacon]) {
-    // beaconList 为已解析的广播数据
+    // Parsed advertising frames of one device
 }
 ```
 
-### 2. 连接
+Supported advertising frame models:
 
-设备广播中带有是否需要密码的标记：
+| Model | Description |
+| --- | --- |
+| `MKBXTiBeacon` | iBeacon frame (UUID, major, minor, Tx power, RSSI@1m) |
+| `MKBXTUIDBeacon` | Eddystone UID frame (namespace ID, instance ID) |
+| `MKBXTURLBeacon` | Eddystone URL frame |
+| `MKBXTTLMBeacon` | Eddystone TLM frame (battery voltage, temperature, advertising count, uptime) |
+| `MKBXTTagInfoBeacon` | Device information frame (battery, MAC address, sensor status) |
+| `MKBXTProductionTestBeacon` | Production test frame (firmware, MAC address, adv parameters) |
+
+### 3.2 Connect
 
 ```swift
-// 需要密码
+// Device protected by a connection password
 MKBXTCentralManager.shared.connect(peripheral: peripheral, password: "123456") { peripheral in
-    // 连接成功
+    // Connected and authenticated
 } failedBlock: { error in
-    // 连接失败
+    // Connection or password failure
 }
 
-// 不需要密码
+// Device without a connection password
 MKBXTCentralManager.shared.connect(peripheral: peripheral) { peripheral in
-    // 连接成功
+    // Connected
 } failedBlock: { error in
-    // 连接失败
+    // Connection failure
 }
 ```
 
-### 3. 读取数据
+Connection status changes are broadcast through `Notification.Name.mk_bxt_peripheralConnectStateChanged`; the reason of a device-initiated disconnect is delivered with `Notification.Name.mk_bxt_deviceDisconnectType`.
 
-`MKBXTInterface` 提供 25 个读取接口，例如：
+### 3.3 Read data
+
+`MKBXTInterface` provides 25 read APIs, for example:
 
 ```swift
 MKBXTInterface.bxt_readMacAddress { result in
-    // result 为设备回传的数据
+    let mac = (result as? [String: Any])?["result"] as? [String: Any]
 } failedBlock: { error in
 }
 ```
 
-### 4. 配置设备
+The read APIs cover device information (model, production date, firmware, hardware, software, manufacturer), MAC address, battery voltage, slot parameters, trigger parameters, sensor configuration, static heartbeat, hall sensor, remote reminder, password verification and more. See `MKBXTInterface.swift` for the complete list.
 
-`MKBXTInterface+MKBXTConfig` 提供 24 个配置接口，例如：
+### 3.4 Configure the device
+
+The configuration extension `MKBXTInterface+MKBXTConfig` provides 24 APIs, for example:
 
 ```swift
 MKBXTInterface.bxt_configConnectable(true) {
-    // 配置成功
+    // Configuration succeeded
 } failedBlock: { error in
 }
 ```
 
-### 5. DFU 升级
+The configuration APIs cover slot parameters, trigger parameters, device mode, sensor configuration, static heartbeat, hall sensor, remote reminder, LED indicator, power off, factory reset, connection password and more. See `MKBXTInterface+MKBXTConfig.swift` for the complete list.
 
-示例工程 `Functions/UpdatePage` 演示了完整的 OTA 流程：控制特征写 `0x00` 开启升级、按 100 字节分片写入 OTA Data 特征、末包按 4 字节对齐补 `0xFF`、完成后写 `0x03` 结束。该逻辑依赖 App 层文件选择与进度展示，因此不在 SDK 内，可按 `MKBXTDFUModule.swift` 复用。
+### 3.5 Notifications
 
-## 四、SDK 目录说明
+Device state changes are published through `NotificationCenter`:
 
-| 文件 | 职责 |
+| Notification | Description |
 | --- | --- |
-| `MKBXTCentralManager.swift` | 全局管理中心：蓝牙状态、扫描、连接、断开 |
-| `MKBXTInterface.swift` | 设备数据读取接口（25 个） |
-| `MKBXTInterface+MKBXTConfig.swift` | 设备配置接口（24 个） |
-| `MKBXTBaseBeacon.swift` | 广播数据模型（UID/URL/TLM/TagInfo/iBeacon 等） |
-| `MKBXTSDKDataAdopter.swift` | 广播与回包数据解析 |
-| `MKBXTOperation.swift` / `MKBXTTaskAdopter.swift` | 串行任务与超时控制 |
-| `MKBXTPeripheral.swift` / `CBPeripheral+MKBXTAdd.swift` | 特征读写封装 |
-| `MKBXTTaskOperationID.swift` | 45 个任务 ID |
-| `MKBXTSDKDefines.swift` | 通知名、服务与特征 UUID、常量 |
+| `.mk_bxt_peripheralConnectStateChanged` | Connection state changed |
+| `.mk_bxt_centralManagerStateChanged` | Bluetooth state changed |
+| `.mk_bxt_deviceDisconnectType` | Device-initiated disconnection with a reason |
+| `.mk_bxt_receiveThreeAxisData` | Live accelerometer data |
+| `.mk_bxt_receiveHallSensorStatusChanged` | Live hall sensor status |
 
-`ConnectManager`、`Functions`、`Expand`、`Resources` 属于示例 App，不随 SDK 交付。
+### 3.6 DFU
+
+The example app (`Functions/UpdatePage`) demonstrates the complete OTA flow: writing `0x00` to the control characteristic to start the upgrade, sending the firmware in 100-byte chunks, padding the last packet to a 4-byte boundary with `0xFF`, and writing `0x03` to finish. It depends on app-level file pickers and UI, therefore it is not part of the SDK. Reuse `MKBXTDFUModule.swift` from the example app if needed.
+
+## 4. SDK files
+
+| File | Responsibility |
+| --- | --- |
+| `MKBXTCentralManager.swift` | Global manager: Bluetooth state, scanning, connection, disconnection, password verification |
+| `MKBXTInterface.swift` | Device data read APIs (25) |
+| `MKBXTInterface+MKBXTConfig.swift` | Device configuration APIs (24) |
+| `MKBXTBaseBeacon.swift` | Advertising models (iBeacon, UID, URL, TLM, TagInfo) |
+| `MKBXTSDKDataAdopter.swift` | Advertising/response parsing and command building |
+| `MKBXTOperation.swift` / `MKBXTTaskAdopter.swift` | Serial task queue, timeout handling and response parsing |
+| `MKBXTPeripheral.swift` / `CBPeripheral+MKBXTAdd.swift` | Characteristic read/write wrappers |
+| `MKBXTTaskOperationID.swift` | 44 task identifiers |
+| `MKBXTSDKDefines.swift` | Protocols, enums and delegate definitions |
+
+## 5. Example app structure
+
+| Path | Description |
+| --- | --- |
+| `ConnectManager/` | Connection sequence and device capability detection |
+| `Functions/ScanPage` | Scanning, filtering and advertising frame parsing |
+| `Functions/SlotConfigPage` | Slot and trigger parameter configuration |
+| `Functions/SlotPage` | Slot overview |
+| `Functions/SensorConfigPage` | Sensor configuration |
+| `Functions/AccelerationPage` | Accelerometer configuration |
+| `Functions/StaticHeartbeatPage` | Static heartbeat configuration |
+| `Functions/HallSensorPage` | Hall sensor configuration |
+| `Functions/RemoteReminderPage` | Remote reminder configuration |
+| `Functions/QuickSwitchPage` | Quick switches |
+| `Functions/SettingPage` | Settings list, password, reset, DFU entry |
+| `Functions/DeviceInfoPage` | Device information |
+| `Functions/UpdatePage` | DFU file selection and upgrade |
+| `Functions/AboutPage` | About page |
+| `Functions/TabBarPage` | Main tab bar |
+| `Expand/`, `Resources/` | Image helper and PNG assets |
+
+`ConnectManager`, `Functions`, `Expand` and `Resources` belong to the example app and are not delivered as part of the SDK.
+
+## 6. Notes
+
+- Bluetooth scanning, connection, password verification, sensor data and the DFU upgrade must be validated on a real device.
+- The SDK validates parameters before sending a command; `nil`/empty required arguments are rejected with an `NSError` whose `userInfo["errorInfo"]` contains a readable reason. All results and errors are delivered on the main thread.
